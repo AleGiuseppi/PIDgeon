@@ -1,0 +1,4 @@
+# Caches and what the programs write
+__pycache__/
+*.pyc
+recordings/
