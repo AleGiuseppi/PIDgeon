@@ -21,3 +21,7 @@ It is one of the [SysteMINI](https://github.com/AleGiuseppi/SysteMINI), the smal
 
 - **Allowed:** using, changing and sharing it for research, teaching and personal use, giving credit: «PIDgeon, Alessandro Giuseppi, Sapienza University of Rome», with a link to this repository.
 - **Not allowed:** commercial use. For that, contact the author.
+
+## Acknowledgements
+
+This work was partially funded and supported by [Automation Intelligence and Control](https://www.ai-co.eu) (AI-CO), a startup of Sapienza University of Rome.
