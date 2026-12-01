@@ -13,7 +13,7 @@ It is one of the [SysteMINI](https://github.com/AleGiuseppi/SysteMINI), the smal
 
 ![The window of PIDgeon during the lesson on the derivative term](software/desktop/pidgeon.png)
 
-**Status.** Working. Both are in Italian.
+**Status.** The software works (in Italian atm) but the lectures still use auto-summary text of my personal drafts instead of proper comments. Minor issues related to unclear labels and slow downs due to the real-time computation of filters in noisy scenarios.
 
 ## Licence
 
